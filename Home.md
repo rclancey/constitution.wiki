@@ -3,7 +3,7 @@
 ## Table of Contents
 
 1. [The Purpose of Government](./The-Purpose-of-Government)
-1. [The Composition of the Electorate](./The-Composotion-of-the-Electorate)
+1. [The Composition of the Electorate](./The-Composition-of-the-Electorate)
     1. Citizenship
     1. Voting Age
     1. Incarceration
