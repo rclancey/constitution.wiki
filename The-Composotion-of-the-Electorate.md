@@ -10,8 +10,6 @@ Historically, the primary purpose of citizenship was to restrict the electorate.
 
 ## Race
 
-Race is a social construct that has historically been used to subjugate one group of people to another.
-
 > No person shall be denied the right to vote on the basis of racial or ethnic heritage, national origin, immigration status, or primary language.
 
 ## Age
