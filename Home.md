@@ -4,11 +4,16 @@
 
 1. [The Purpose of Government](./The-Purpose-of-Government)
 1. [The Composition of the Electorate](./The-Composition-of-the-Electorate)
-    1. Citizenship
-    1. Voting Age
-    1. Incarceration
-    1. Immigration
-    1. Residency
+    1. [Gender](./The-Composition-of-the-Electorate#gender)
+    1. [Race](./The-Composition-of-the-Electorate#race)
+    1. [Age](./The-Composition-of-the-Electorate#age)
+    1. [Criminal Sanctions](./The-Composition-of-the-Electorate#criminal-sanctions)
+    1. [Competence](./The-Composition-of-the-Electorate#competence)
+    1. [Residency](./The-Composition-of-the-Electorate#residency)
+        1. [People with multiple homes](./The-Composition-of-the-Electorate#people-with-multiple-homes)
+        1. [People with no home](./The-Composition-of-the-Electorate#people-with-no-home)
+        1. [Those confined against their will](./The-Composition-of-the-Electorate#those-confined-against-their-will)
+        1. [Those living abroad](./The-Composition-of-the-Electorate#those-living-abroad)
 1. [The Composition of the Government](./The-Composition-of-the-Government)
     1. The Parliament
     1. The Senate
