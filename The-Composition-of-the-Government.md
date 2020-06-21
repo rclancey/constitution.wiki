@@ -1,0 +1,126 @@
+The experience of the governing structures of the United States has shown that the separation of legislative power from executive power leads to executive supremacy rather than the legislative supremacy the Constitution's authors envisioned. In order for the legislature to exercise its supremacy over the executive, executive functions must be carried out under the authority of the legislature.
+
+However, the notion of checks and balances within governing structures has value in curbing the excesses of absolute authority. So we invest the legislative power in a Parliament, which is responsible for drafting, enacting and carrying out the law. In a Senate, we invest the power to veto acts of Parliament. And finally, we invest in a Supreme Court the power to invalidate acts of Parliament that run afoul of provisions of this constitution, to settle disputes between conflicting provisions in the law, and to protect the rights of the people from the privations of authoritarian government.
+
+> The government shall consist of three bodies, the [Parliament](#parliament), the [Senate](#the-senate), and the Supreme Court.
+
+## Parliament
+
+Single member districts drawn by politicians do not promote equal representation in the legislature. They encourage politicians to draw districts in such a way as to solidify their hold on power without regard to majoritarian support. Political parties have evolved as a means for people to organize around shared values and agendas, and we should embrace this aspect of parties. Geographical concerns remain relevant to communities, and so we should also strive to give voice to those local concerns that are separate from partisan opinion.
+
+Several countries have established representative bodies that embrace both partisan and geographic representation via a system known as [Mixed Member Proportional Representation](https://en.wikipedia.org/wiki/Mixed-member_proportional_representation) in which a portion of a body's members are elected to represent traditional geographical single-member districts, and the rest are chosen by allocating a number of seats to each party, based on the proportion of votes received by that party, and each party chooses members to fill those seats.
+
+> Parliament shall consist of elected representatives in a mixed member proportional system. The number of members elected to represent geographically bounded districts shall be equal to the number of representatives elected by party preference.
+
+### Districts
+
+Districts should be as compact as possible, while respecting the geography of existing communities.
+
+Parliament shall have a number of districts such that no district contains less than one hundred thousand residents, nor more than two hundred thousand residents at the time of the most recent census.
+
+The ratio of the population of the largest district to the population of the smallest district may be no larger than 1.05.
+
+District boundaries must be continuous and contiguous. District boundaries should be compact and respect existing community boundaries, where possible.
+
+Parliament itself shall be responsible for determining the number of districts and their boundaries, following each census.
+
+Candidates for district representative shall be nominated by party, and no party may nominate more than one candidate in any district.
+
+District representatives shall be elected using instant runoff voting.
+
+### Parties
+
+30 days prior to an election, each party qualified for the ballot must publish the list of members, in order, that it will appoint to Parliament based on its allocation of seats.
+
+Any party which receives at least one percent of the national vote is entitled to at least one seat in Parliament. Any party which receives less than one percent of the national vote and does not win any district election is not entitled to any party list seats.
+
+Party seats shall be allocated using the method of equal proportions. Initially, each party will be allocated the number of seats won in district elections. Then any party with no district-based seats that received at least one percent of the party vote shall be allocated one seat. The remaining seats shall be allocated one at a time to the party with the highest priority, with priority defined as the ratio of the number of votes the party received to the geometric mean of of the number of seats the party is currently assigned and the number of seats the party would be assigned if the next seat were allocated to the party. Mathematically, this can be expressed as
+
+    P = V / ((n * (n + 1)) ^  (1/2))
+
+Where `P` is the party's priority, `V` is the number of votes received by the party, and `n` is the number of seats currently allocated to the party.
+
+No person elected to represent a district may also fill a party list seat.
+
+Any party currently represented in Parliament is automatically qualified for the ballot. A party may also qualify for the ballot by submitting petitions signed by one half of one percent of the number of votes cast in the prior election, or upon the sponsorship of five members of the Senate.
+
+## Term
+
+Elections for Parliament shall be concluded on the first day of June in years divisible by four, and newly elected members shall take office at noon on the first day of July.
+
+The Senate, with the consent of three fifths of its membership, may dissolve Parliament and call early elections to fill the remainder of the current Parliament's term. In this case, An election must be concluded within thirty days of the Senate dissolving Parliament, and newly elected members shall take office at noon, seven days following the conclusion of the election.
+
+In all cases, elections must be held open for ten consecutive calendar days. Polling stations must be located within the boundaries of the precincts they serve, and no precinct may contain more than ten thousand residents. Polling locations must be open at uniform hours, and must open no later than 7 AM, local time, and close no earlier than 9 PM, local time on each day of the election.
+
+The Senate shall be the judge of the elections, returns and qualifications of the members of Parliament.
+
+## Qualifications
+
+No person may serve in Parliament who has not reached the age of 25 years.
+
+No person may serve in Parliament who has been convicted of a felony.
+
+No person may serve in Parliament while simultaneously serving in the armed
+forces.
+
+## Organization
+
+The first order of business for a newly seated Parliament is to choose the government. The Prime Minister is the head of government, and shall be chosen by the members of Parliament via instant runoff voting. The Leader of the
+Opposition shall be chosen with the same votes, but with those ultimately cast for the Prime Minister discarded.
+
+### Legislative Committees
+
+The legislative business of the Parliament shall be allocated among several committees. A committee may be established by an act of Parliament, which may also define the policy purview of the committee. A legislative committee may also be dissolved by an act of Parliament, which may also transfer its purview to other legislative committees.
+
+The Prime Minister shall select fifteen members of each legislative committee, and the Leader of the Opposition shall select twelve members of each legislative committee. Each committee shall elect its own chair.
+
+Legislative committees may divide their work amongst up to five subcommittees. The committee may establish such subcommittees without a formal act of Parliament. Subcommittees may have no more than nine members. The Prime Minister and the Leader of the Opposition shall each appoint half of the members of a subcommittee from amongst the committee's members, and the chair of the committee shall appoint the chair of the subcommittee from amongst the committee's members.
+
+Any member of Parliament may propose a bill. The Prime Minister or the Leader of the Opposition may refer such a bill to one or more committees with purview over the topic of the bill. The committee may then amend the bill and report it back to the whole Parliament with any further proposed amendments. Any bill reported back to the whole Parliament by every committee to which it was referred shall be considered by the whole Parliament within ten legislative days.
+
+### Executive Departments
+
+The executive business of Parliament shall be performed by executive departments. An executive department may be established by an act of Parliament. The executive officers of the executive departments form the cabinet.
+
+The Prime Minister shall nominate an executive officer and two deputies for each executive department, and the Leader of the Opposition shall nominate a shadow officer and one deputy for each executive departments. Such nominations must be confirmed by a majority of the full membership of Parliament.
+
+# The Senate
+
+The Senate shall consist of one thousand members, randomly chosen from amongst the population of eligible voters. One fourth of their number shall be chosen and seated in each even numbered year, for a term of eight years.
+
+## Selection
+
+Parliament shall devise a method for randomly selecting candidates for the Senate.
+
+For each class of Senators, one thousand randomly chosen candidates shall be summoned to the Capitol on the first day of February in even numbered years. The presiding judge of the Supreme Court shall oversee the selection of Senators.  The Prime Minister and the Leader of the Opposition in Parliament shall each have the option of dismissing up to two hundred of the candidates for any reason whatsoever. The remaining candidates may petition the presiding judge to be released from service on the grounds of ineligibility, incapacity, or insurmountable obstacles. Any remaining candidate may be dismissed with the unanimous agreement of the Prime Minister, the Leader of the Opposition and the presiding judge of the Supreme Court. The two hundred and fifty remaining candidates with the lowest randomly assigned priority shall be chosen as Senators.
+
+## Term
+
+The term of a Senator shall begin at noon on the first day of April in an even numbered year and expire eight years thereafter.
+
+## Qualifications
+
+No person may serve in the Senate who has not reached the age of 18 years.
+
+No person may serve in the Senate who currently holds public elective or judicial office.
+
+No person may serve in the Senate while simultaneously incarcerated in prison for a felony.
+
+No person may serve in the Senate while simultaneously serving in the armed forces.
+
+## Organization
+
+The President of the Senate is the head of state.  On the fifteenth day of December of even numbered years, the Senate shall choose from amongst its members a President and Vice President independently via instant runoff voting. The term of the President and Vice President shall commence at noon on the first day of January in odd numbered years and expire two years thereafter. Any member of the Senate may serve as President or Vice President so long as he or she remains a member of the Senate.
+
+At any time, the Vice President may offer a motion to depose the President. If such a motion carries, the Vice President shall become the President for the remainder of the current President's term.  If the motion fails, the Vice President is deposed. In either case, the Senate shall then elect a new Vice President.
+
+
+
+The first order of business for a newly seated Parliament is to choose the government. The Prime Minister is the head of government, and shall be chosen by the members of Parliament via instant runoff voting. The Leader of the Opposition shall be chosen with the same votes, but with those ultimately cast for the Prime Minister discarded.
+
+Legislative power is vested solely in the Parliament. While Parliament may delegate to executive agencies the power to promulgate the technical rules and minutae necessary to carry out Parliament's legislative vision, Parliament, and Parliament alone is responsible for drafting and enacting public policy.
+
+Parliament may enact legislation with a majority of its membership in favor. However, should two thirds of the membership of the Senate disapprove, the bill shall be returned to Parliament for reconsideration. If Parliament again passes the bill with at least two thirds of its membership in favor, the bill shall become law. If a majority of the Senate disapproves of a bill,
+
+Executive power is similarly vested in Parliament. However, Parliament may delegate, as it sees fit, some or all of its executive authority to executive ministers such as the prime minister or various cabinet ministers, or to
+independent bodies. In all such cases, this delegation of executive authority must be made via legislation, and Parliament shall always retain the power to rescind or modify such delegations of its executive power through passage of overriding legislation.
