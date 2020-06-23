@@ -15,13 +15,13 @@
         1. [Those confined against their will](./The-Composition-of-the-Electorate#those-confined-against-their-will)
         1. [Those living abroad](./The-Composition-of-the-Electorate#those-living-abroad)
 1. [The Composition of the Government](./The-Composition-of-the-Government)
-    1. The Parliament
-    1. The Senate
-    1. The Judiciary
+    1. [The Parliament](./Composition-of-Parliament)
+    1. [The Senate](./Composition-of-the-Senate)
+    1. [The Judiciary](./Composition-of-the-Judiciary)
 1. [The Organization of the Government](./The-Organization-of-the-Government)
-    1. The Prime Minister
-    1. The Cabinet
-    1. The Shadow Ministers
+    1. [The Prime Minister](./The-Organization-of-the-Government#the-prime-minister)
+    1. [The Cabinet](./The-Organization-of-the-Government#the-cabinet)
+    1. [The Shadow Cabinet](./The-Organization-of-the-Government#the-shadow-cabinet)
 1. [The Electoral Process](./The-Electoral-Process)
     1. Mixed Member/Proportional Representation
     1. Instant Runoff Voting
