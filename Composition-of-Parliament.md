@@ -8,11 +8,15 @@ Several countries have established representative bodies that embrace both parti
 
 ## Districts
 
-Districts should be as compact as possible, while respecting the geography of existing communities. To respect the principle of one person, one vote, districts should have an equally sized populations (or as close to equal as practical). And districts should be small enough that their representatives can adequately represent the diversity of their constituents, yet not so numerous as to make their assembly impractical.
+Districts should be as compact as possible, while respecting the geography of existing communities. To respect the principle of one person, one vote, districts should have an equally sized populations (or as close to equal as practical). And districts should be small enough that their representatives can adequately represent the diversity of their constituents, yet not so numerous as to make their assembly impractical. And in order to determine their size, they must be measured periodically.
+
+> Parliament shall commission a census of the resident population every eight years, in the year prior to the expiration of the term of Parliament.
 
 > Parliament itself shall be responsible for determining the number of districts and their boundaries, following each census, but no district shall have fewer than one hundred thousand residents not more than two hundred and fifty thousand residents as of the most recent census.
 > 
-> District boundaries must be continuous and contiguous. District boundaries should be compact and respect existing community boundaries, where possible. However, the ratio of the population of the largest district to the population of the smallest district may be no larger than 1.05
+> District boundaries must be continuous and contiguous. District boundaries should be compact and respect existing community boundaries, where possible. However, the ratio of the population of the largest district to the population of the smallest district may be no larger than 1.05.
+> 
+> In the event of a vacancy in the representation of a district, due to resignation, removal, death or other incapacity, the President of the Senate shall call a special election in the district within forty five days of the vacancy, and the winner shall be seated immediately upon certification of the election by the Senate.
 
 ## Parties
 
@@ -41,6 +45,8 @@ Parties are always evolving, and we should strive to ensure that as the preferen
 Therefore:
 
 > Any party currently represented in Parliament is automatically qualified for the ballot. A party may also qualify for the ballot by submitting petitions signed by one half of one percent of the number of votes cast in the prior election, or upon the sponsorship of five members of the Senate.
+
+> In the event of a vacancy in the representation of a party, due to resignation, removal, death or other incapacity, the vacancy shall remain unfilled until the next general election.
 
 ## Term
 
