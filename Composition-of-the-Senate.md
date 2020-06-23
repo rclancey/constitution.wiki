@@ -1,0 +1,9 @@
+A bicameral legislature provides a useful check on government overreach. But in order to fulfill that function the two houses must be substantially different in their composition and function. We propose the creation of a Senate, composed of a randomly selected cross section of the populace, whose primary function is not crafting legislative language or deal making, but rather overseeing the work of the Parliament.
+
+Its members should be chosen much the same way that juries are selected. A random sampling of the population is gathered and then vetted by the government, the opposition, and the court. As we do not expect members of this body to begin with an expertise or even interest in governance, we should set the terms of these citizen legislators long enough for them to gain expertise, and stagger their terms so that the body as a whole can pass on institutional learnings to each class of Senators.
+
+Therefore:
+
+> The Senate shall be composed of one thousand residents, chosen for a term of eight years, with one fourth of their number chosen every two years, and their terms beginning the first day of January in odd numbered years.
+> 
+> On the first day of October in even numbered years, the Ministry of Public Administration shall, by a method enacted by Parliament, randomly select and notify a pool of two thousand prospective Senators from amongst the resident population. These prospective Senators shall convene in the Capital on the first day of December for final selection by the Prime Minister, the Leader of the Opposition and the Chief Justice of the Supreme Court, who shall question them as to their suitability for service in the Senate. The Prime Minister and the Leader of the Opposition may each excuse up to one hundred prospective Senators for any reason whatsoever. The Chief Justice shall then consider requests from prospective Senators to be excused for valid reasons as enacted by Parliament.
