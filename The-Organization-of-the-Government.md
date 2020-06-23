@@ -14,7 +14,7 @@ The Speaker is responsible for proposing the rules of parliamentary procedure to
 
 The Prime Minister is the head of government. He or she is responsible for the faithful execution of the law, appointing the principal officers of the executive ministries, appointing the majority of the members of legislative and oversight committees, nominating judges to the Supreme Court, and commanding the military during wartime. The Prime Minister is chosen by a majority of the members of Parliament, and directs the governing coalition's legislative agenda.
 
-## The Leader of the Opposition
+### The Leader of the Opposition
 
 The Leader of the Opposition may be thought of as the Prime Minister in waiting. He or she leads the partisan coalition that stands in opposition to the Prime Minister's legislative agenda, and is responsible for appointing the inspectors general of the executive ministries, and appointing a minority of the members of legislative and oversight committees.
 
@@ -33,6 +33,10 @@ The executive business of Parliament shall be performed by executive ministries.
 > The principal officers and inspectors general of the executive ministries need not be members of Parliament. However, members of Parliament may server in these positions, in which case, they may not also serve on any legislative or oversight committee.
 
 ## Legislative Committees
+
+Parliament needs to establish committees to draft and review legislation and to oversee the execution of the law. These committees should be given a charter that establishes their policy focus and the functions of the government over which they should exercise oversight. The majority should control the committees, but the opposition should have the opportunity to be heard. A reasonable division between them should allow for the majority to prevail in the face of one or two defections, but not silence the opposition. So we grant 15 seats to the majority, and 12 to the opposition.
+
+Committee oversight of the government requires that committees have the power to compel testimony from the government. But we must also recognize the right against self incrimination. Committees have two options when requesting potentially self incriminating testimony: Parliament, at the recommendation of the committee, may grant immunity to the witness (either transactional immunity or use and derivative use immunity), or may simply prohibit the witness from serving in government while refusing testimony (though no such prohibition should extend beyond the term of Parliament).
 
 > The legislative business of the Parliament shall be allocated among several committees. A committee may be established by an act of Parliament, which may also define the policy purview of the committee. A legislative committee may also be dissolved by an act of Parliament, which may also transfer its purview to other legislative committees.
 > 
