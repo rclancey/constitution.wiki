@@ -47,3 +47,44 @@ Committee oversight of the government requires that committees have the power to
 > Any member of Parliament may propose a bill. The Speaker shall refer such a bill to one or more committees with purview over the topic of the bill. The committee may then amend the bill and report it back to the whole Parliament with any further proposed amendments. Any bill reported back to the whole Parliament by every committee to which it was referred shall be considered by the whole Parliament within ten legislative days.
 > 
 > Legislative committees may compel the appearance of witnesses to answer questions as to the operation of the executive ministries. No person may be compelled to provide testimony which may put the witness in jeopardy of criminal sanction. However, any person refusing to answer on this basis may be barred by the committee from serving in government until the witness provides the requested testimony or the Parliament expires or dissolves.
+
+## Ministries
+
+The following is a summary of the various ministries we would expect Parliament to establish, though by no means is this meant to be exhaustive.
+
+* Ministry of Foreign Affairs
+  * Diplomatic relations (embassies and ambassadors)
+  * Immigration, customs and border control
+  * International trade regulation
+  * Foreign intelligence collection
+* Ministry of Defense
+  * Military branches
+  * Military intelligence
+  * Weapons development
+* Ministry of Justice
+  * Public prosecutors
+  * Public defenders
+  * Criminal investigations
+  * Domestic intelligence
+  * Protective service
+* Ministry of Finance
+  * Treasury
+  * Central bank
+  * Tax collection
+  * Financial market regulation
+  * Universal basic income
+* Ministry of Health
+  * Medical insurance & providers
+  * Pharmaceutical regulation
+  * Public health regulation
+  * Disaster response
+  * Nutrition assistance
+* Ministry of Transportation
+* Ministry of Education
+* Ministry of Culture
+* Ministry of Commerce
+* Ministry of Public Administration
+* Ministry of the Environment
+* Ministry of Science & Technology
+
+  
