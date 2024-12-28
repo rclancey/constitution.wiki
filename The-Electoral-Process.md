@@ -3,7 +3,7 @@
 Parties should be organized with a publicly available charter that describes:
 
 * The animating values of the party
-* The criteria for party membership [^1]
+* The criteria for party membership[^1]
 * The leadership structure and processes for electing leaders
 * The processes for nominating candidates for single winner offices
 * The processes for placing candidates on legislative party lists
@@ -49,13 +49,13 @@ Several countries have established representative bodies that embrace both parti
 Therefore:
 
 > [!IMPORTANT]
-> _**Legislative bodies shall consist of elected representatives in a mixed member proportional system. The number of members elected to represent geographic districts shall be equal to the number of representatives elected by party list.
+> _**Legislative bodies shall consist of elected representatives in a mixed member proportional system. The number of members elected to represent geographic districts shall be equal to the number of representatives elected by party list.**_
 > 
-> Elections for the legislature shall present each voter with two questions:
-> 1. A ranked choice vote for a district representative
-> 1. A single choice of party preference
+> _**Elections for the legislature shall present each voter with two questions:**_
+> 1. _**A ranked choice vote for a district representative**_
+> 1. _**A single choice of party preference**_
 > 
-> No person elected to represent a district may also fill a party list seat.**_
+> _**No person elected to represent a district may also fill a party list seat.**_
 
 ### Districts
 

@@ -8,6 +8,7 @@ However, these provisions should not be read in isolation, but in the context of
 
 Some of the provisions in this document are foundational, and the authors believe that altering them would undermine the fundamental nature of the government constituted herein. These provisions are not to be amended, short of adopting an entirely new constitution.
 
+> [!IMPORTANT]
 > _**Foundational provisions are denoted in bold blocks**_
 
 However, the authors of this constitution are not so confident in our own abilities to see the future as to foreclose on the possibility that some provisions of this constitution may prove unworkable, or that future circumstances will require changes or additions to this document. Indeed, it is the authors' intention that this constitution be a living document, that is frequently amended by future generations to suit the needs of the people, rather than a holy text that is perfect and unchanging.
