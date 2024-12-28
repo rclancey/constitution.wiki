@@ -32,11 +32,13 @@ Therefore:
 
 ## Competence
 
-There are people who are, through age related mental deterioration or psychiatric disorders, unable to make sound judgements about their own well being, and may be deemed incompetent. As voting is an important exercise in judgement about one's own well being, a person deemed incompetent may not be capable of voting. However, we must take extreme precautions against the abuse of such competence determinations. A person may only be determined ineligible to vote be reason of incompetence if a three judge court panel unanimously agrees that the person is not fit to live independently, manage his or her own financial affairs, and does not have a clear understanding of objective reality.  Any such determination is subject to appeal, and may not be in force for a period longer than five years.
+There are people who are, through age related mental deterioration or psychiatric disorders, unable to make sound judgements about their own well being, and may be deemed incompetent. As voting is an important exercise in judgement about one's own well being, a person deemed incompetent may not be capable of voting. However, we must take extreme precautions against the abuse of such competence determinations. A person may only be determined ineligible to vote by reason of incompetence if a three judge court panel unanimously agrees that the person is not fit to live independently, manage his or her own financial affairs, and does not have a clear understanding of objective reality. Anyone facing a judgement of incompetence must be afforded the opportunity to challenge any evidence supporting their incapacity before the court, with the assistence of counsel. Any such determination is subject to appeal, and may not be in force for a period longer than five years.
 
 Therefore:
 
-> No person shall be denied the right to vote on the basis of mental capacity, unless proven to a unanimous three judge court, that said person is unfit to live independently, unfit to manage his or her own financial affairs, and to be incapable of recognizing objective reality. No such judgement shall extend to a period of more than five years without review.
+> No person shall be denied the right to vote on the basis of mental capacity, unless proven to a unanimous three judge court, that said person is unfit to live independently, unfit to manage his or her own financial affairs, and to be incapable of recognizing objective reality.
+> Any person subjected to the question of mental capacity shall have the right to challenge any claims of incompetence against them before the court, with the assistance of counsel.
+> No such judgement shall extend to a period of more than five years without review.
 
 ## Residency
 
@@ -46,7 +48,7 @@ Each person is entitled to vote in the elections for any jurisdiction whose terr
 
 A person with multiple homes should not be permitted to vote multiple times. But how should we determine which home represents a person's *primary* residence? We should consider multiple factors: Where does the person sleep most often? Where has the person lived the longest? Where has the person lived most recently? Where does the person himself or herself consider "home". The answer to these questions may not all point to the same home. So let us make this arrangement: for the purposes of electoral representation, a person may claim one place as a primary residence, provided that the person has slept in the residence on at least 20 separate occasions in the 90 days prior to an election, and has not voted in another jurisdiction in the preceding year.
 
-The residence claimed as a person's primary residence for the purposes of electoral representation must also be treated as the person's primary residence for all other governmental purposes, including taxation.
+The residence claimed as a person's primary residence for the purposes of electoral representation must also be treated as the person's primary residence for all other governmental purposes, including taxation and the census.
 
 ### People with no home
 

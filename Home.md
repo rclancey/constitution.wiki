@@ -2,6 +2,7 @@
 
 ## Table of Contents
 
+1. [Preface](./Preface)
 1. [The Purpose of Government](./The-Purpose-of-Government)
 1. [The Composition of the Electorate](./The-Composition-of-the-Electorate)
     1. [Gender](./The-Composition-of-the-Electorate#gender)
@@ -14,6 +15,10 @@
         1. [People with no home](./The-Composition-of-the-Electorate#people-with-no-home)
         1. [Those confined against their will](./The-Composition-of-the-Electorate#those-confined-against-their-will)
         1. [Those living abroad](./The-Composition-of-the-Electorate#those-living-abroad)
+1. [The Electoral Process](./The-Electoral-Process)
+    1. [Parties](./The-Electoral-Process#parties)
+    1. [Single Winnder Offices](./The-Electoral-Process#single-member-offices)
+    1. [Legislative Bodies](./The-Electoral-Process#legislative-bodies)
 1. [The Composition of the Government](./The-Composition-of-the-Government)
     1. [The Parliament](./Composition-of-Parliament)
     1. [The Senate](./Composition-of-the-Senate)
@@ -22,9 +27,6 @@
     1. [The Prime Minister](./The-Organization-of-the-Government#the-prime-minister)
     1. [The Cabinet](./The-Organization-of-the-Government#the-cabinet)
     1. [The Shadow Cabinet](./The-Organization-of-the-Government#the-shadow-cabinet)
-1. [The Electoral Process](./The-Electoral-Process)
-    1. Mixed Member/Proportional Representation
-    1. Instant Runoff Voting
 1. [The Legislative Process](./The-Legislative-Process)
     1. Single Subject
     1. Clear Language
